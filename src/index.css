@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-teal: #075C51;
+  --color-secondary-teal: #0A7B6C;
+  --color-light-teal: #E6F4F2;
+  --color-warm-sand: #F8F5F0;
+  --color-text-primary: #1A2332;
+  --color-text-secondary: #3D4F63;
+  --color-text-muted: #8A97A5;
+  --color-amber: #D97706;
+  --color-amber-bg: #FEF3C7;
+  --color-success: #16A34A;
+  --color-error: #DC2626;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --radius-card: 20px;
+  --radius-chip: 12px;
+}
+
+body {
+  background-color: var(--color-warm-sand);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── React Day Picker brand overrides ─── */
+.rdp-karuna .rdp-root {
+  --rdp-accent-color: #075C51;
+  --rdp-accent-background-color: #E6F4F2;
+  --rdp-today-color: #075C51;
+  --rdp-day-width: 44px;
+  --rdp-day-height: 44px;
+  --rdp-day_button-width: 40px;
+  --rdp-day_button-height: 40px;
+  --rdp-day_button-border-radius: 50%;
+  --rdp-selected-border: 2px solid #075C51;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.rdp-karuna .rdp-selected .rdp-day_button {
+  background-color: #075C51;
+  color: #FFFFFF;
+  border-color: #075C51;
+}
+
+.rdp-karuna .rdp-selected {
+  font-size: inherit;
+  font-weight: 600;
+}
+
+.rdp-karuna .rdp-today:not(.rdp-selected) .rdp-day_button {
+  border: 2px solid #E6F4F2;
+  color: #075C51;
+  font-weight: 600;
+}
+
+.rdp-karuna .rdp-day_button:hover:not(:disabled) {
+  background-color: #E6F4F2;
+}
+
+.rdp-karuna .rdp-disabled .rdp-day_button {
+  color: #8A97A5;
+}
+
+.rdp-karuna .rdp-chevron {
+  fill: #075C51;
+}
+
+.rdp-karuna .rdp-weekday {
+  color: #3D4F63;
+  font-weight: 500;
+}
+
+.rdp-karuna .rdp-month_caption {
+  color: #1A2332;
+  font-family: 'DM Sans', sans-serif;
+}
